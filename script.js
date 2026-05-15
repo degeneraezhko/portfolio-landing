@@ -20,17 +20,43 @@ if (saved) {
 const burger = document.getElementById("burger");
 const nav = document.querySelector(".header__nav");
 
+function closeMobileMenu() {
+  nav.style.display = "";
+  nav.style.flexDirection = "";
+  nav.style.position = "";
+  nav.style.top = "";
+  nav.style.right = "";
+  nav.style.background = "";
+  nav.style.padding = "";
+  nav.style.borderRadius = "";
+  nav.style.border = "";
+}
+
 burger.addEventListener("click", () => {
   const open = nav.style.display === "flex";
-  nav.style.display = open ? "none" : "flex";
-  nav.style.flexDirection = "column";
-  nav.style.position = "absolute";
-  nav.style.top = "60px";
-  nav.style.right = "20px";
-  nav.style.background = "var(--surface)";
-  nav.style.padding = open ? "" : "16px";
-  nav.style.borderRadius = "8px";
-  nav.style.border = open ? "" : "1px solid var(--border)";
+  if (open) {
+    closeMobileMenu();
+  } else {
+    nav.style.display = "flex";
+    nav.style.flexDirection = "column";
+    nav.style.position = "absolute";
+    nav.style.top = "60px";
+    nav.style.right = "20px";
+    nav.style.background = "var(--surface)";
+    nav.style.padding = "16px";
+    nav.style.borderRadius = "8px";
+    nav.style.border = "1px solid var(--border)";
+  }
+});
+
+nav.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", closeMobileMenu);
+});
+
+window.addEventListener("resize", () => {
+  if (window.innerWidth > 768) {
+    closeMobileMenu();
+  }
 });
 
 // Scroll animations
