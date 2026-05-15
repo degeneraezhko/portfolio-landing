@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Разработчик — Портфолио</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="header__logo">dev.portfolio</a>
+      <nav class="header__nav">
+        <a href="#about">Обо мне</a>
+        <a href="#skills">Навыки</a>
+        <a href="#projects">Проекты</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">🌙</button>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="container hero__content">
+      <h1 class="hero__title">Python & JavaScript<br>разработчик</h1>
+      <p class="hero__subtitle">Создаю ботов, API, парсеры и веб-приложения. Быстро и качественно.</p>
+      <div class="hero__actions">
+        <a href="#projects" class="btn btn--primary">Мои проекты</a>
+        <a href="#contact" class="btn btn--outline">Связаться</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section__title">Обо мне</h2>
+      <div class="about__grid">
+        <div class="about__text">
+          <p>Разрабатываю на Python и JavaScript: от Telegram-ботов и парсеров до полноценных API и веб-приложений.</p>
+          <p>Люблю чистый код, автоматизацию и задачи, где можно применить оба стека.</p>
+        </div>
+        <div class="about__stats">
+          <div class="stat">
+            <span class="stat__number">5+</span>
+            <span class="stat__label">Проектов</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number">2</span>
+            <span class="stat__label">Языка</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number">Python</span>
+            <span class="stat__label">Основной стек</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="skills">
+    <div class="container">
+      <h2 class="section__title">Навыки</h2>
+      <div class="skills__grid">
+        <div class="skill-card">
+          <h3>Backend</h3>
+          <ul>
+            <li>Python, FastAPI, Django</li>
+            <li>REST API, JWT, OAuth</li>
+            <li>SQLite, PostgreSQL</li>
+            <li>SQLAlchemy, Alembic</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Frontend</h3>
+          <ul>
+            <li>JavaScript (ES6+), TypeScript</li>
+            <li>HTML5, CSS3, BEM</li>
+            <li>React, Next.js</li>
+            <li>Адаптивная вёрстка</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Инструменты</h3>
+          <ul>
+            <li>Git, GitHub</li>
+            <li>Docker, Linux</li>
+            <li>CI/CD, Nginx</li>
+            <li>Telegram Bot API</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Автоматизация</h3>
+          <ul>
+            <li>Парсинг (BS4, Selenium)</li>
+            <li>Скрипты и CLI-утилиты</li>
+            <li>Webhook-интеграции</li>
+            <li>APScheduler, Cron</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section__title">Проекты</h2>
+      <div class="projects__grid">
+        <article class="project-card">
+          <div class="project-card__badge">Python</div>
+          <h3>Telegram Task Bot</h3>
+          <p>Бот-планировщик задач с приоритетами, дедлайнами и статистикой.</p>
+          <div class="project-card__tags">
+            <span>python-telegram-bot</span><span>SQLite</span>
+          </div>
+          <a href="#" class="project-card__link">GitHub →</a>
+        </article>
+        <article class="project-card">
+          <div class="project-card__badge">Python</div>
+          <h3>Price Parser</h3>
+          <p>Парсер цен с уведомлениями о снижении и экспортом в CSV/JSON.</p>
+          <div class="project-card__tags">
+            <span>BeautifulSoup</span><span>requests</span><span>YAML</span>
+          </div>
+          <a href="#" class="project-card__link">GitHub →</a>
+        </article>
+        <article class="project-card">
+          <div class="project-card__badge">Python</div>
+          <h3>FastAPI Auth API</h3>
+          <p>REST API с JWT-авторизацией, ролевой моделью и Swagger-документацией.</p>
+          <div class="project-card__tags">
+            <span>FastAPI</span><span>SQLAlchemy</span><span>JWT</span>
+          </div>
+          <a href="#" class="project-card__link">GitHub →</a>
+        </article>
+        <article class="project-card">
+          <div class="project-card__badge">JavaScript</div>
+          <h3>Analytics Dashboard</h3>
+          <p>Дашборд с графиками, таблицами и фильтрацией данных в реальном времени.</p>
+          <div class="project-card__tags">
+            <span>Chart.js</span><span>CSS Grid</span>
+          </div>
+          <a href="#" class="project-card__link">GitHub →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="contact">
+    <div class="container">
+      <h2 class="section__title">Контакты</h2>
+      <form class="contact-form" id="contactForm">
+        <div class="contact-form__row">
+          <input type="text" name="name" placeholder="Имя" required>
+          <input type="email" name="email" placeholder="Email" required>
+        </div>
+        <textarea name="message" placeholder="Сообщение" rows="5" required></textarea>
+        <button type="submit" class="btn btn--primary">Отправить</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© 2025 dev.portfolio</span>
+      <div class="footer__links">
+        <a href="https://github.com/degeneraezhko" target="_blank">GitHub</a>
+        <a href="https://t.me/h8r_k4l4" target="_blank">Telegram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
